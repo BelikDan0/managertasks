@@ -1,0 +1,12 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  background: linear-gradient(135deg, #eaf2ef 0%, #f5f1e8 100%);
+  color: #132a2e;
+  line-height: 1.5;
+  min-height: 100vh;
+}
